@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PawLuxe — Banho & Tosa Premium</title>
+  <meta name="description" content="Pet Shop de alto padrão especialista em Banho e Tosa. Agende agora e proporcione o melhor para o seu pet." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style/style.css" />
+</head>
+<body>
+
+  <!-- ─── CURSOR GLOW ─── -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ─── NAVBAR ─── -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">🐾</span>
+        <span class="logo-text">Paw<span class="logo-accent">Luxe</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#servicos">Serviços</a>
+        <a href="#diferenciais">Por que nós</a>
+        <a href="#depoimentos">Clientes</a>
+        <a href="#contato">Contato</a>
+        <a href="#agendamento" class="btn-nav">Agendar agora</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Atendimento Premium · São Paulo
+      </div>
+      <h1 class="hero-title">
+        Seu Pet Merece<br />
+        <span class="neon-text">O Melhor Cuidado</span>
+      </h1>
+      <p class="hero-subtitle">
+        Especialistas em banho, tosa e estética animal. Utilizamos produtos hipoalergênicos, ambientes climatizados e profissionais certificados para o conforto total do seu companheiro.
+      </p>
+      <div class="hero-ctas">
+        <a href="#agendamento" class="btn-primary pulse-btn">
+          <span>Agendar Agora</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#servicos" class="btn-ghost">Ver Serviços</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-target="2400">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Pets atendidos</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="98">0</span><span class="stat-plus">%</span>
+          <span class="stat-label">Satisfação</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="7">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Anos de experiência</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="pet-card-float">
+        <div class="pet-card-inner">
+          <div class="pet-emoji">🐶</div>
+          <div class="pet-card-info">
+            <strong>Thor — Golden Retriever</strong>
+            <span>Tosa Completa + Hidratação</span>
+            <div class="pet-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-ring ring-1"></div>
+      <div class="hero-ring ring-2"></div>
+      <div class="hero-ring ring-3"></div>
+      <div class="hero-paw">🐾</div>
+    </div>
+  </section>
+
+  <!-- ─── TRUST BAR ─── -->
+  <div class="trust-bar">
+    <div class="trust-inner">
+      <div class="trust-item"><span class="t-icon">🏆</span> Melhor Pet Shop SP 2024</div>
+      <div class="trust-sep">·</div>
+      <div class="trust-item"><span class="t-icon">🌿</span> Produtos Hipoalergênicos</div>
+      <div class="trust-sep">·</div>
+      <div class="trust-item"><span class="t-icon">🔒</span> Ambiente Monitorado 24h</div>
+      <div class="trust-sep">·</div>
+      <div class="trust-item"><span class="t-icon">⚡</span> Agendamento Online</div>
+      <div class="trust-sep">·</div>
+      <div class="trust-item"><span class="t-icon">🎓</span> Equipe Certificada</div>
+    </div>
+  </div>
+
+  <!-- ─── SERVIÇOS ─── -->
+  <section class="services" id="servicos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">O que oferecemos</span>
+        <h2 class="section-title">Serviços <span class="neon-text">Premium</span></h2>
+        <p class="section-desc">Cada procedimento pensado com carinho para o bem-estar do seu pet.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card featured">
+          <div class="card-badge-top">
+            <span class="badge-bestseller">⭐ Mais Vendido</span>
+          </div>
+          <div class="card-icon-wrap">
+            <span class="card-icon">🛁</span>
+          </div>
+          <h3>Banho & Tosa Completa</h3>
+          <p>Banho com shampoo premium, secagem profissional, tosa higiênica, hidratação e perfume especial.</p>
+          <div class="card-meta">
+            <span class="meta-time">⏱ 2h00</span>
+            <span class="meta-price">A partir de <strong>R$ 89</strong></span>
+          </div>
+          <a href="#agendamento" class="btn-card pulse-btn">Agendar</a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon-wrap">
+            <span class="card-icon">✂️</span>
+          </div>
+          <h3>Tosa Higiênica</h3>
+          <p>Limpeza das áreas sensíveis: virilha, patas, ouvidos e patinhas. Mantém a higiene entre as tosas completas.</p>
+          <div class="card-meta">
+            <span class="meta-time">⏱ 1h30</span>
+            <span class="meta-price">A partir de <strong>R$ 55</strong></span>
+          </div>
+          <a href="#agendamento" class="btn-card">Agendar</a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon-wrap">
+            <span class="card-icon">💎</span>
+          </div>
+          <h3>Spa & Hidratação</h3>
+          <p>Banho relaxante com óleos essenciais, máscara hidratante profissional e massagem corporal completa.</p>
+          <div class="card-meta">
+            <span class="meta-time">⏱ 2h30</span>
+            <span class="meta-price">A partir de <strong>R$ 120</strong></span>
+          </div>
+          <a href="#agendamento" class="btn-card">Agendar</a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon-wrap">
+            <span class="card-icon">🐱</span>
+          </div>
+          <h3>Tosa para Gatos</h3>
+          <p>Ambiente calmo e especializado. Tosa lion cut, higiênica ou estética com toda atenção que seu felino merece.</p>
+          <div class="card-meta">
+            <span class="meta-time">⏱ 1h00 – 2h00</span>
+            <span class="meta-price">A partir de <strong>R$ 75</strong></span>
+          </div>
+          <a href="#agendamento" class="btn-card">Agendar</a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon-wrap">
+            <span class="card-icon">💅</span>
+          </div>
+          <h3>Pet Nail Art</h3>
+          <p>Corte, lixamento e decoração das unhas com esmaltes pet-safe em dezenas de cores e designs exclusivos.</p>
+          <div class="card-meta">
+            <span class="meta-time">⏱ 45min</span>
+            <span class="meta-price">A partir de <strong>R$ 40</strong></span>
+          </div>
+          <a href="#agendamento" class="btn-card">Agendar</a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon-wrap">
+            <span class="card-icon">🦷</span>
+          </div>
+          <h3>Limpeza Dental</h3>
+          <p>Escovação com creme dental enzimático pet-friendly, removendo tártaro e prevenindo doenças periodontais.</p>
+          <div class="card-meta">
+            <span class="meta-time">⏱ 30min</span>
+            <span class="meta-price">A partir de <strong>R$ 35</strong></span>
+          </div>
+          <a href="#agendamento" class="btn-card">Agendar</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── DIFERENCIAIS ─── -->
+  <section class="features" id="diferenciais">
+    <div class="container">
+      <div class="features-grid">
+        <div class="features-text">
+          <span class="section-eyebrow">Por que a PawLuxe</span>
+          <h2 class="section-title">Tecnologia &<br /><span class="neon-text">Cuidado Real</span></h2>
+          <p class="features-lead">Somos mais do que um pet shop. Somos um espaço onde seu animal de estimação recebe atenção técnica, carinhosa e segura.</p>
+          <div class="feature-list">
+            <div class="feature-item">
+              <div class="feat-icon">🌡️</div>
+              <div>
+                <strong>Climatização individual</strong>
+                <p>Cada box tem temperatura controlada para o conforto do pet.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feat-icon">📹</div>
+              <div>
+                <strong>Câmeras em tempo real</strong>
+                <p>Assista ao banho do seu pet pelo app enquanto ele é atendido.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feat-icon">🧴</div>
+              <div>
+                <strong>Cosméticos certificados</strong>
+                <p>Linha vegana, hipoalergênica e dermatologicamente testada.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feat-icon">📋</div>
+              <div>
+                <strong>Ficha técnica digital</strong>
+                <p>Histórico completo do seu pet acessível a qualquer hora.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="features-visual">
+          <div class="tech-card">
+            <div class="tech-header">
+              <span class="tech-dot green"></span>
+              <span class="tech-dot yellow"></span>
+              <span class="tech-dot red"></span>
+              <span class="tech-title">PawLuxe Dashboard</span>
+            </div>
+            <div class="tech-body">
+              <div class="dash-line">
+                <span class="dash-label">🐶 Thor</span>
+                <span class="dash-status active">Em atendimento</span>
+              </div>
+              <div class="dash-line">
+                <span class="dash-label">🐱 Luna</span>
+                <span class="dash-status waiting">Aguardando</span>
+              </div>
+              <div class="dash-line">
+                <span class="dash-label">🐶 Rex</span>
+                <span class="dash-status done">Concluído ✓</span>
+              </div>
+              <div class="dash-progress">
+                <span>Banho & Tosa em andamento</span>
+                <div class="progress-bar"><div class="progress-fill" style="width:65%"></div></div>
+                <span class="progress-pct">65%</span>
+              </div>
+              <div class="dash-notify">
+                <span>🔔</span> Thor está quase pronto! Previsão: 20min
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── DEPOIMENTOS ─── -->
+  <section class="testimonials" id="depoimentos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">O que dizem nossos clientes</span>
+        <h2 class="section-title">Aprovado por <span class="neon-text">Tutores Reais</span></h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Thor saiu impecável! Nunca vi ele tão relaxado depois de um banho. A equipe é incrível, super atenciosa e o ambiente é lindo."</p>
+          <div class="testi-author">
+            <div class="author-avatar">AM</div>
+            <div>
+              <strong>Amanda Moura</strong>
+              <span>Tutora do Thor 🐶</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card featured-testi">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Minha gata é super estressada com banho, mas aqui ela ficou calma! O ambiente diferenciado e os profissionais fizeram toda a diferença. Já sou cliente fiel."</p>
+          <div class="testi-author">
+            <div class="author-avatar">CS</div>
+            <div>
+              <strong>Carla Santos</strong>
+              <span>Tutora da Mel 🐱</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"O sistema de câmeras é fantástico! Fiquei acompanhando tudo pelo celular. Serviço de altíssimo nível, preço justo e resultado perfeito."</p>
+          <div class="testi-author">
+            <div class="author-avatar">RO</div>
+            <div>
+              <strong>Ricardo Oliveira</strong>
+              <span>Tutor do Bolt 🐕</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── AGENDAMENTO ─── -->
+  <section class="booking" id="agendamento">
+    <div class="container">
+      <div class="booking-grid">
+        <div class="booking-info">
+          <span class="section-eyebrow">Agendar</span>
+          <h2 class="section-title">Reserve o <span class="neon-text">Horário</span><br />do Seu Pet</h2>
+          <p>Preencha o formulário e entraremos em contato para confirmar. O agendamento é rápido e sem compromisso.</p>
+          <div class="booking-perks">
+            <div class="perk">✅ Confirmação em até 1h</div>
+            <div class="perk">✅ Cancelamento gratuito</div>
+            <div class="perk">✅ Lembrete por WhatsApp</div>
+          </div>
+          <div class="contact-info">
+            <div class="ci-item">
+              <span>📍</span>
+              <span>Av. Paulista, 1578 — São Paulo, SP</span>
+            </div>
+            <div class="ci-item">
+              <span>📞</span>
+              <span>(11) 99999-0000</span>
+            </div>
+            <div class="ci-item">
+              <span>🕘</span>
+              <span>Seg–Sex: 8h–19h · Sáb: 8h–17h</span>
+            </div>
+          </div>
+        </div>
+        <div class="booking-form-wrap">
+          <div class="form-card" id="formCard">
+            <div class="form-header">
+              <span class="form-step-label">Formulário de Agendamento</span>
+            </div>
+            <div class="form-body">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="tutorName">Nome do Tutor</label>
+                  <input type="text" id="tutorName" placeholder="Seu nome completo" />
+                </div>
+                <div class="form-group">
+                  <label for="petName">Nome do Pet</label>
+                  <input type="text" id="petName" placeholder="Nome do seu pet" />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone">Telefone / WhatsApp</label>
+                  <input type="tel" id="phone" placeholder="(11) 99999-9999" maxlength="15" />
+                </div>
+                <div class="form-group">
+                  <label for="petType">Espécie</label>
+                  <select id="petType">
+                    <option value="">Selecione</option>
+                    <option>Cachorro</option>
+                    <option>Gato</option>
+                    <option>Outro</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="service">Serviço</label>
+                  <select id="service">
+                    <option value="">Selecione o serviço</option>
+                    <option>Banho & Tosa Completa</option>
+                    <option>Tosa Higiênica</option>
+                    <option>Spa & Hidratação</option>
+                    <option>Tosa para Gatos</option>
+                    <option>Pet Nail Art</option>
+                    <option>Limpeza Dental</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="bookDate">Data</label>
+                  <input type="date" id="bookDate" />
+                </div>
+              </div>
+              <div class="form-group full">
+                <label for="notes">Observações (opcional)</label>
+                <textarea id="notes" placeholder="Alergias, comportamento, pedidos especiais..." rows="3"></textarea>
+              </div>
+              <button class="btn-submit pulse-btn" id="submitBtn" onclick="submitForm()">
+                <span>Confirmar Agendamento</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="form-success" id="formSuccess" style="display:none">
+            <div class="success-icon">🎉</div>
+            <h3>Agendamento Solicitado!</h3>
+            <p>Entraremos em contato em até 1 hora para confirmar o horário do seu pet.</p>
+            <button class="btn-ghost" onclick="resetForm()">Fazer outro agendamento</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">🐾</span>
+            <span class="logo-text">Paw<span class="logo-accent">Luxe</span></span>
+          </a>
+          <p>Cuidado premium para quem você ama. Especialistas em banho, tosa e estética animal desde 2017.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram" class="social-btn">📸</a>
+            <a href="#" aria-label="WhatsApp" class="social-btn">💬</a>
+            <a href="#" aria-label="Facebook" class="social-btn">👍</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Serviços</h4>
+          <a href="#servicos">Banho & Tosa</a>
+          <a href="#servicos">Tosa Higiênica</a>
+          <a href="#servicos">Spa & Hidratação</a>
+          <a href="#servicos">Nail Art</a>
+        </div>
+        <div class="footer-links">
+          <h4>Empresa</h4>
+          <a href="#diferenciais">Sobre nós</a>
+          <a href="#depoimentos">Clientes</a>
+          <a href="#galeria">Galeria</a>
+          <a href="#agendamento">Agendamento</a>
+        </div>
+        <div class="footer-links">
+          <h4>Contato</h4>
+          <a href="tel:+5511999990000">📞 (11) 99999-0000</a>
+          <a href="mailto:oi@pawluxe.com.br">✉️ oi@pawluxe.com.br</a>
+          <a href="#">📍 Av. Paulista, 1578</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 PawLuxe. Todos os direitos reservados.</p>
+        <p>Feito com ❤️ para pets e seus tutores</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ─── WHATSAPP FLOATING ─── -->
+  <a href="https://wa.me/5511999990000?text=Olá!%20Gostaria%20de%20agendar%20um%20serviço." class="whatsapp-fab" target="_blank" rel="noopener" aria-label="WhatsApp">
+    💬
+  </a>
+
+  <!-- ─── BACK TO TOP ─── -->
+  <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">↑</button>
+
+  <script src="script/script.js"></script>
+</body>
+</html>
